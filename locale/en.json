@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "One-click app restart",
+    "description": "Puts a restart button above Settings in the sidebar footer and restarts the whole DSH desktop app — process and all, not just the window.",
+    "detail": "docs/DETAIL.md"
+  }
+}

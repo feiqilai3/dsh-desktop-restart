@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "一键重启桌面端",
+    "description": "在侧栏底部设置按钮上方放一个重启按钮，真正重启整个 DSH 桌面端进程，不只是关窗口。",
+    "detail": "docs/DETAIL.md"
+  }
+}
